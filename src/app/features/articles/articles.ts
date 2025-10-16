@@ -45,7 +45,7 @@ export class Articles implements OnInit {
 
   openNewArticle(selectedArticle:Article) {
     console.log('Article ===>', selectedArticle);
-    this.router.navigate(['home', `${selectedArticle.article_id}`, `${selectedArticle.source_priority}`], {queryParams: {article: JSON.stringify(selectedArticle)}})
+    this.router.navigate(['home', 'article', `${selectedArticle.title}`], {queryParams: {article: JSON.stringify(selectedArticle)}})
   }
 
 }

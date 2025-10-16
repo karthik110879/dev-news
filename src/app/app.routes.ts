@@ -7,6 +7,6 @@ export const routes: Routes = [
   {path: "", component: Articles},
   {path: "news", component: Explore},
   {path: "home", component: Articles},
-  {path: "home/:articleId/:articleTitle", component: ReadArticle},
+  {path: "home/article/:articleTitle", component: ReadArticle},
   {path: '', redirectTo: '/home', pathMatch: 'full' }
 ];
