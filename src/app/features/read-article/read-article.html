@@ -1,0 +1,26 @@
+@if (selectedArticle !== null) {
+  <div class="max-w-6xl mx-auto bg-white shadow-md rounded-lg overflow-hidden border border-gray-200">
+    <img [src]="selectedArticle.image_url" alt="Article Image" class="w-full h-64 object-contain ">
+
+    <div class="p-6">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">{{selectedArticle.title || 'OK'}}</h2>
+      <p class="text-sm text-gray-500 mb-4">Published on: <span class="font-medium">{{selectedArticle.pubDate | date:'medium'}}</span></p>
+
+      <p class="text-gray-700 mb-4">
+        {{selectedArticle.description}}
+      </p>
+
+      <button type="button" (click)="redirectUser(selectedArticle)" class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800">
+        Read the full article
+      </button>
+
+      <div class="flex items-center justify-between text-sm text-gray-600">
+        <span>By: <span class="font-medium">{{selectedArticle.source_name}}</span></span>
+        <!-- <a href="https://www.hjnews.com/hjnews.com" target="_blank" class="flex items-center gap-2 hover:underline">
+          <img src="https://m.bvytvi.com/hjnews.jpg" alt="Source Icon" class="w-5 h-5 rounded-full">
+          Hjnews
+        </a> -->
+      </div>
+    </div>
+  </div>
+}
